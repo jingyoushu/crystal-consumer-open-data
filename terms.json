@@ -1,0 +1,310 @@
+{
+  "source": "https://jingyoushu.com",
+  "license": "CC-BY-4.0",
+  "generatedAt": "2026-12-19",
+  "count": 18,
+  "items": [
+    {
+      "slug": "3a-5a-7a",
+      "term": "3A、5A、7A",
+      "aliases": [
+        "3A",
+        "5A",
+        "7A",
+        "3A 水晶",
+        "5A 水晶",
+        "7A 水晶",
+        "水晶3a 5a 7a",
+        "水晶3a5a7a",
+        "水晶3A 5A 7A",
+        "AAA 水晶",
+        "水晶等级",
+        "水晶级别"
+      ],
+      "category": "等级",
+      "standardStatus": "商家自创说法",
+      "shortAnswer": "水晶商品里的 3A、5A、7A 通常是商家自己的排序，不是一张能跨商家换算的统一等级表。数字再大，也不能单独证明天然、无处理、有证书或更值钱；先让卖家把 A 数对应的颜色、净度、尺寸和处理写清楚。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-12-03",
+      "url": "https://jingyoushu.com/dictionary/3a-5a-7a"
+    },
+    {
+      "slug": "baoguoti",
+      "term": "包裹体",
+      "aliases": [
+        "水晶包裹体",
+        "包裹體",
+        "包体",
+        "内含物",
+        "宝石包裹体"
+      ],
+      "category": "外观",
+      "standardStatus": "国家标准术语",
+      "shortAnswer": "“包裹体”指长在宝石内部的其他矿物晶体，或充着液体、气体的小空腔。它只说明内部看得到东西，既不等于杂质，也不能单独证明天然、无处理或更值钱；先问它在哪、是什么、有没有检测依据。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-09-30",
+      "url": "https://jingyoushu.com/dictionary/baoguoti"
+    },
+    {
+      "slug": "baohuajing",
+      "term": "爆花晶",
+      "aliases": [
+        "爆晶",
+        "爆花水晶",
+        "爆裂晶"
+      ],
+      "category": "处理",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "“爆花晶”（也叫“爆晶”）不是水晶品种或等级，指的是水晶经加热后快速淬冷、内部产生放射状裂隙的形态；市场上通常还会再染色，让颜色沿裂隙渗入。这个词只描述被制造出来的形态，不能证明材料天然，也不是等级词；密集裂隙还会影响佩戴时的抗磕碰能力，要先当风险信号看。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-10-01",
+      "url": "https://jingyoushu.com/dictionary/baohuajing"
+    },
+    {
+      "slug": "bingtou",
+      "term": "冰透",
+      "aliases": [
+        "冰透水晶",
+        "冰种水晶",
+        "高冰水晶"
+      ],
+      "category": "品质",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "水晶商品里的 “冰透”通常是在形容看起来通透、可见内容较少的外观感受，不是国家标准等级，也不能单独证明天然、无处理或更值钱。把它拆成颜色、透明度、可见内含物/裂隙、尺寸和同件信息，才可以比较。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/bingtou"
+    },
+    {
+      "slug": "boliti",
+      "term": "玻璃体",
+      "aliases": [
+        "玻璃种",
+        "冰体",
+        "玻璃底"
+      ],
+      "category": "品质",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "商家用来形容晶体内部极干净、透明度接近玻璃的说法。它描述的是净度，不涉及真假，也没有统一的判定门槛——同一串珠子，A 店叫玻璃体，B 店可能只叫「高透」。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/boliti"
+    },
+    {
+      "slug": "chaoqi",
+      "term": "超七",
+      "aliases": [
+        "超七水晶",
+        "Super Seven",
+        "超级七"
+      ],
+      "category": "品质",
+      "standardStatus": "商家自创说法",
+      "shortAnswer": "“超七”是市场上常见的集合名，不是一种可仅凭名称确认的统一“七矿物”身份，也不是国家标准等级。先让商家逐项写清主体材料、可见内含物依据、处理、同件照片和报告范围；名称本身不能证明天然、稀有或更值钱。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/chaoqi"
+    },
+    {
+      "slug": "cma-cnas",
+      "term": "CMA、CNAS",
+      "aliases": [
+        "CMA",
+        "CNAS",
+        "CMA认证",
+        "CNAS认证",
+        "CNAS认可",
+        "资质认定标志"
+      ],
+      "category": "证书",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "CMA是市场监管部门对检测机构的“资质认定”标志，CNAS是机构自愿申请、由认可委评审的“实验室认可”。两者说的是机构在哪些项目范围内有资质或被认可，不是这件水晶天然、无处理或更值钱的证明。",
+      "meansMoreExpensive": "无关",
+      "updatedAt": "2026-09-30",
+      "url": "https://jingyoushu.com/dictionary/cma-cnas"
+    },
+    {
+      "slug": "guojian-zhengshu",
+      "term": "国检证书",
+      "aliases": [
+        "国检报告",
+        "国检鉴定证书",
+        "国检",
+        "珠宝国检证书"
+      ],
+      "category": "证书",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "“国检证书”不是一张万能、单一的证书标签。它不能脱离发证机构、检测对象、项目、报告编号和查询路径来判断；有报告也不自动等于天然、无处理、值多少钱或一定对应你收到的那件。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/guojian-zhengshu"
+    },
+    {
+      "slug": "jingti",
+      "term": "净体",
+      "aliases": [
+        "净体水晶",
+        "全净体",
+        "晶体干净"
+      ],
+      "category": "品质",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "水晶商品里的 “净体”通常想表达看起来干净、通透、可见内含物和裂隙较少。它不是国家标准等级，也不能单独证明天然、无处理或更值钱；颜色、可见内容、裂隙、尺寸和材料身份要分别核对。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/jingti"
+    },
+    {
+      "slug": "lie",
+      "term": "裂",
+      "aliases": [
+        "冰裂",
+        "裂纹",
+        "裂隙",
+        "水晶有裂"
+      ],
+      "category": "品质",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "水晶商品里的 “裂”通常是在说可见的裂隙或疑似裂纹；它优先关系到位置、程度和佩戴风险，不是天然证明。不能只凭照片判定裂隙性质；靠近孔道、镶口或已出现松动、崩口时，应先停戴并请专业人士判断。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/lie"
+    },
+    {
+      "slug": "mankuang",
+      "term": "满矿",
+      "aliases": [
+        "满矿水晶",
+        "满矿绿幽灵",
+        "满矿草莓晶"
+      ],
+      "category": "品质",
+      "standardStatus": "商家自创说法",
+      "shortAnswer": "内含物类水晶商品里的 “满矿”通常想表达可见包裹体很多、覆盖感强或画面很满。它不是国家标准术语，也不能单独证明包裹体种属、天然、无处理或更值钱；先看同件里的分布、通透度、裂隙、尺寸和材料披露。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/mankuang"
+    },
+    {
+      "slug": "maoyan-xiaoying",
+      "term": "猫眼效应",
+      "aliases": [
+        "猫眼",
+        "活光",
+        "Cat's Eye",
+        "Chatoyancy"
+      ],
+      "category": "外观",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "“猫眼效应”是一种光学现象：弧面切割的宝石表面出现一条随光源转动而移动的窄反光亮线，由内部平行排列的针状或纤维状包裹体造成。它不是矿物品种，也不是国家标准等级；不同材料（金绿宝石、虎眼石等）承载的猫眼价值层级完全不同，人造玻璃也能做出相似外观，看到亮线不能反推天然。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-21",
+      "url": "https://jingyoushu.com/dictionary/maoyan-xiaoying"
+    },
+    {
+      "slug": "mian",
+      "term": "棉",
+      "aliases": [
+        "棉絮",
+        "棉絮感",
+        "水晶有棉"
+      ],
+      "category": "品质",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "水晶商品里的 “棉”通常是在描述肉眼看到的云雾、絮状或朦胧感，不是天然证明，也不是统一等级。先记录它在同一件里的位置、可见程度和对观感的影响；要判断材料身份、包裹体性质或处理，仍需看完整信息或送检。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/mian"
+    },
+    {
+      "slug": "ranse",
+      "term": "染色",
+      "aliases": [
+        "染色处理",
+        "染色水晶",
+        "染过色",
+        "水晶染色",
+        "染色石",
+        "染色的",
+        "dyed",
+        "染色處理"
+      ],
+      "category": "处理",
+      "standardStatus": "国家标准术语",
+      "shortAnswer": "“染色”在 GB/T 16552—2017 里的规范写法是“染色处理”：把有色油、染料等渗入珠宝玉石，改善或改变颜色。标准把它归为“处理”，只有玉髓例外归“优化”。它不等于假货，颜色好看也回答不了有没有染过，买之前要问清并看报告备注。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-10-01",
+      "url": "https://jingyoushu.com/dictionary/ranse"
+    },
+    {
+      "slug": "xingguang-xiaoying",
+      "term": "星光效应",
+      "aliases": [
+        "星光",
+        "星光粉晶",
+        "星芒",
+        "四射星光",
+        "六射星光",
+        "Star effect",
+        "Asterism"
+      ],
+      "category": "外观",
+      "standardStatus": "国家标准术语",
+      "shortAnswer": "“星光效应”是弧面宝石表面在平行光下出现两条或两条以上交叉亮线的光学现象，GB/T 16552—2017 有定义和命名规则。它不是品质等级：星芒可以出现在价值差别很大的材料上，也能由实验室培育或扩散处理做出，看到星芒不能反推材料、天然或是否处理。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-10-01",
+      "url": "https://jingyoushu.com/dictionary/xingguang-xiaoying"
+    },
+    {
+      "slug": "youhua-chuli",
+      "term": "优化处理",
+      "aliases": [
+        "优化",
+        "处理",
+        "宝石处理",
+        "水晶优化"
+      ],
+      "category": "处理",
+      "standardStatus": "国家标准术语",
+      "shortAnswer": "“优化”和“处理”在 GB/T 16552—2017 的珠宝玉石名称语境中有规范用法，但商品只写“优化处理”仍不够。它不自动等于假货，也不等于天然保证；购买前要问清具体方法、材料身份、报告备注、同件实物和保养影响。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-08-18",
+      "url": "https://jingyoushu.com/dictionary/youhua-chuli"
+    },
+    {
+      "slug": "yuncai",
+      "term": "晕彩",
+      "aliases": [
+        "晕彩效应",
+        "暈彩",
+        "暈彩效應",
+        "拉长石晕彩",
+        "拉长光",
+        "labradorescence"
+      ],
+      "category": "外观",
+      "standardStatus": "国家标准术语",
+      "shortAnswer": "“晕彩”指宝石随角度出现的彩色光。GB/T 16553 的 2010 版把“晕彩效应”定义为光的干涉、衍射产生的颜色现象，对应 iridescence（现行 2017 版本站未查到原文）；GB/T 16552 不让它参与定名。GIA 把 iridescence 当总称，拉长光、月光效应都算其中的现象。它不说明真假、天然或价格。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-10-01",
+      "url": "https://jingyoushu.com/dictionary/yuncai"
+    },
+    {
+      "slug": "zhujiao",
+      "term": "注胶",
+      "aliases": [
+        "注胶处理",
+        "浸胶",
+        "树脂充填",
+        "充填",
+        "注膠"
+      ],
+      "category": "处理",
+      "standardStatus": "行业通用商业描述",
+      "shortAnswer": "“注胶”是商家和行业对树脂类充填的口语，GB/T 16552—2017 里没有这个词，对应的规范术语是“充填”。它不自动等于假货，也不一定算“处理”：标准按充填的材料和程度分成“优化”和“处理”，买之前要问清是哪一种。",
+      "meansMoreExpensive": "不一定",
+      "updatedAt": "2026-09-30",
+      "url": "https://jingyoushu.com/dictionary/zhujiao"
+    }
+  ]
+}
