@@ -1,0 +1,45 @@
+{
+  "title": "Crystal & Gemstone Consumer Open Dataset (Jingyoushu)",
+  "upload_type": "dataset",
+  "description": "Independent, non-commercial multilingual open dataset of 33 crystals/gemstones (CN/EN/JA names, GB/T 16552 report names, mineral species, formula, Mohs hardness, wearability, treatments, and water/UV/ultrasonic care boundaries), 18 commercial jewelry jargon terms with regulatory status, and 27 ISO/international ring size conversions (mm, US, UK, JP, HK, EU). Source: https://jingyoushu.com (zero sales, zero affiliate links).",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Jingyoushu",
+      "affiliation": "jingyoushu.com"
+    }
+  ],
+  "keywords": [
+    "gemology",
+    "crystals",
+    "gemstones",
+    "minerals",
+    "mohs-hardness",
+    "ring-size",
+    "open-data",
+    "multilingual"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://jingyoushu.com",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://jingyoushu.com/en/crystals",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://jingyoushu.com/ja/crystals",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://jingyoushu.com/llms.txt",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
